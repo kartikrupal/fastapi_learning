@@ -1,0 +1,143 @@
+{
+  "drivers": [
+    {
+      "id": 1,
+      "name": "Max Verstappen",
+      "number": 1,
+      "team": "Red Bull Racing",
+      "country": "Netherlands",
+      "championships": 4,
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Charles Leclerc",
+      "number": 16,
+      "team": "Ferrari",
+      "country": "Monaco",
+      "championships": 0,
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Lewis Hamilton",
+      "number": 44,
+      "team": "Ferrari",
+      "country": "United Kingdom",
+      "championships": 7,
+      "status": "Active"
+    },
+    {
+      "id": 4,
+      "name": "Lando Norris",
+      "number": 4,
+      "team": "McLaren",
+      "country": "United Kingdom",
+      "championships": 0,
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "George Russell",
+      "number": 63,
+      "team": "Mercedes",
+      "country": "United Kingdom",
+      "championships": 0,
+      "status": "Active"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Ferrari",
+      "country": "Italy",
+      "base": "Maranello",
+      "team_principal": "Fred Vasseur",
+      "drivers": [
+        "Charles Leclerc",
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "name": "Red Bull Racing",
+      "country": "Austria",
+      "base": "Milton Keynes",
+      "team_principal": "Christian Horner",
+      "drivers": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "name": "McLaren",
+      "country": "United Kingdom",
+      "base": "Woking",
+      "team_principal": "Andrea Stella",
+      "drivers": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "name": "Mercedes",
+      "country": "Germany",
+      "base": "Brackley",
+      "team_principal": "Toto Wolff",
+      "drivers": [
+        "George Russell"
+      ]
+    }
+  ],
+  "telemetry": [
+    {
+      "driver": "Max Verstappen",
+      "lap": 15,
+      "speed": 331.4,
+      "gear": 8,
+      "throttle": 100,
+      "brake": false,
+      "drs": true,
+      "track": "Monaco"
+    },
+    {
+      "driver": "Charles Leclerc",
+      "lap": 32,
+      "speed": 324.8,
+      "gear": 8,
+      "throttle": 100,
+      "brake": false,
+      "drs": true,
+      "track": "Monaco"
+    },
+    {
+      "driver": "Lewis Hamilton",
+      "lap": 20,
+      "speed": 318.5,
+      "gear": 7,
+      "throttle": 96,
+      "brake": false,
+      "drs": true,
+      "track": "Silverstone"
+    }
+  ],
+  "weather": [
+    {
+      "city": "Bangalore",
+      "temperature": 28,
+      "humidity": 64,
+      "condition": "Cloudy",
+      "wind_speed": 12
+    },
+    {
+      "city": "Delhi",
+      "temperature": 36,
+      "humidity": 42,
+      "condition": "Sunny",
+      "wind_speed": 9
+    },
+    {
+      "city": "Mumbai",
+      "temperature": 31,
+      "humidity": 82,
+      "condition": "Rainy",
+      "wind_speed": 18
+    }
+  ]
+}

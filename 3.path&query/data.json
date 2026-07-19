@@ -1,0 +1,42 @@
+[
+  {
+    "part_id": 101,
+    "name": "Frameless Wiper Blades",
+    "category": "exterior",
+    "price": 24.99,
+    "in_stock": true,
+    "compatibility": ["hatchback", "sedan"]
+  },
+  {
+    "part_id": 102,
+    "name": "Shark Fin Roof Antenna",
+    "category": "exterior",
+    "price": 18.50,
+    "in_stock": true,
+    "compatibility": ["sedan", "suv"]
+  },
+  {
+    "part_id": 103,
+    "name": "Specialized OBD2 Car Cable",
+    "category": "electronics",
+    "price": 35.00,
+    "in_stock": false,
+    "compatibility": ["universal"]
+  },
+  {
+    "part_id": 104,
+    "name": "LED Headlight Bulbs",
+    "category": "electronics",
+    "price": 45.99,
+    "in_stock": true,
+    "compatibility": ["suv", "truck"]
+  },
+  {
+    "part_id": 105,
+    "name": "All-Weather Floor Mats",
+    "category": "interior",
+    "price": 55.00,
+    "in_stock": true,
+    "compatibility": ["universal"]
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "golfers": [
+    {
+      "id": 1,
+      "name": "Tiger Woods",
+      "country": "United States",
+      "age": 50,
+      "handicap": 0,
+      "turnedProfessional": 1996,
+      "majorWins": 15,
+      "worldRanking": 125
+    },
+    {
+      "id": 2,
+      "name": "Rory McIlroy",
+      "country": "Northern Ireland",
+      "age": 37,
+      "handicap": 0,
+      "turnedProfessional": 2007,
+      "majorWins": 5,
+      "worldRanking": 2
+    },
+    {
+      "id": 3,
+      "name": "Scottie Scheffler",
+      "country": "United States",
+      "age": 30,
+      "handicap": 0,
+      "turnedProfessional": 2018,
+      "majorWins": 3,
+      "worldRanking": 1
+    },
+    {
+      "id": 4,
+      "name": "Jon Rahm",
+      "country": "Spain",
+      "age": 31,
+      "handicap": 0,
+      "turnedProfessional": 2016,
+      "majorWins": 2,
+      "worldRanking": 4
+    },
+    {
+      "id": 5,
+      "name": "Xander Schauffele",
+      "country": "United States",
+      "age": 32,
+      "handicap": 0,
+      "turnedProfessional": 2015,
+      "majorWins": 2,
+      "worldRanking": 3
+    },
+    {
+      "id": 6,
+      "name": "Collin Morikawa",
+      "country": "United States",
+      "age": 29,
+      "handicap": 0,
+      "turnedProfessional": 2019,
+      "majorWins": 2,
+      "worldRanking": 6
+    },
+    {
+      "id": 7,
+      "name": "Viktor Hovland",
+      "country": "Norway",
+      "age": 28,
+      "handicap": 0,
+      "turnedProfessional": 2019,
+      "majorWins": 0,
+      "worldRanking": 8
+    },
+    {
+      "id": 8,
+      "name": "Ludvig Aberg",
+      "country": "Sweden",
+      "age": 26,
+      "handicap": 0,
+      "turnedProfessional": 2023,
+      "majorWins": 0,
+      "worldRanking": 5
+    },
+    {
+      "id": 9,
+      "name": "Tommy Fleetwood",
+      "country": "England",
+      "age": 35,
+      "handicap": 0,
+      "turnedProfessional": 2010,
+      "majorWins": 0,
+      "worldRanking": 12
+    },
+    {
+      "id": 10,
+      "name": "Hideki Matsuyama",
+      "country": "Japan",
+      "age": 34,
+      "handicap": 0,
+      "turnedProfessional": 2013,
+      "majorWins": 1,
+      "worldRanking": 9
+    },
+    {
+      "id": 11,
+      "name": "Brooks Koepka",
+      "country": "United States",
+      "age": 36,
+      "handicap": 0,
+      "turnedProfessional": 2012,
+      "majorWins": 5,
+      "worldRanking": 14
+    },
+    {
+      "id": 12,
+      "name": "Jordan Spieth",
+      "country": "United States",
+      "age": 33,
+      "handicap": 0,
+      "turnedProfessional": 2012,
+      "majorWins": 3,
+      "worldRanking": 18
+    },
+    {
+      "id": 13,
+      "name": "Justin Thomas",
+      "country": "United States",
+      "age": 33,
+      "handicap": 0,
+      "turnedProfessional": 2013,
+      "majorWins": 2,
+      "worldRanking": 15
+    },
+    {
+      "id": 14,
+      "name": "Cameron Smith",
+      "country": "Australia",
+      "age": 33,
+      "handicap": 0,
+      "turnedProfessional": 2013,
+      "majorWins": 1,
+      "worldRanking": 16
+    },
+    {
+      "id": 15,
+      "name": "Shane Lowry",
+      "country": "Ireland",
+      "age": 39,
+      "handicap": 0,
+      "turnedProfessional": 2009,
+      "majorWins": 1,
+      "worldRanking": 20
+    }
+  ]
+}
